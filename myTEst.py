@@ -1,5 +1,4 @@
-from unittest import TestCase
-
+from testCase import TestCase
 
 class MyTest(TestCase):
 
@@ -17,3 +16,6 @@ class MyTest(TestCase):
 
     def test_c(self):
         print('test_c')
+
+    def run(self, result):
+        result.test_started()
