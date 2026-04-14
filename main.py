@@ -1,7 +1,10 @@
-from unittest import TestSuite
 
 from testCaseTest import TestCaseTest
+from testLoader import TestLoader
+from testLoaderTest import TestLoaderTest
 from testResult import TestResult
+from testRunner import TestRunner
+from testSuite import TestSuite
 from testSuiteTest import TestSuiteTest
 
 result = TestResult()
@@ -53,3 +56,8 @@ suite.add_test(TestSuiteTest('test_suite_multiple_run'))
 suite.run(result)
 print(result.summary())
 
+loader = TestLoader()
+suite = loader.make_suite(TestLoaderTest)
+
+runner = TestRunner()
+runner.run(suite)

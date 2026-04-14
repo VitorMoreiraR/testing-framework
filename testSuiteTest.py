@@ -7,6 +7,12 @@ from testStub import TestStub
 
 class TestSuiteTest(TestCase):
 
+    def set_up(self):
+        self.result = TestResult()
+
+    def tear_down(self):
+        pass
+
     def test_suite_size(self):
         suite = TestSuite()
 

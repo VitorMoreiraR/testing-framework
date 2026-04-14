@@ -9,6 +9,9 @@ class TestCaseTest(TestCase):
     def set_up(self):
         self.result = TestResult()
 
+    def tear_down(self):
+        pass
+
     def test_result_success_run(self):
         stub = TestStub('test_success')
         stub.run(self.result)
